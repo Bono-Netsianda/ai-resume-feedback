@@ -1,0 +1,1 @@
+import{o as e,t as s}from"./chunk-QMGIS6GS-DX0VMMAr.js";const t=()=>e.jsxs("nav",{className:"navbar",children:[e.jsx(s,{to:"/",children:e.jsx("p",{className:"text-2xl font-bold text-gradient",children:"OneResume By BonoDev"})}),e.jsx(s,{to:"/upload",className:"primary-button w-fit",children:"Upload Resume"})]});export{t as N};
